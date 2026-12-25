@@ -1,0 +1,13 @@
+{
+ "base": "template.pptx",
+ "title": "example.com | SEO | Intro",
+ "slides": [
+  {"from": 1, "set": {"2": "KICK-OFF MEETING\nexample.com"}},
+  {"from": 2, "set": {"2": "example.com",
+    "4": "Contract signed. Access to analytics is open.",
+    "6": "Grow organic revenue in Poland in 12 months.",
+    "8": "Create the chat. Send the brief. Start the technical audit."},
+   "keep": [3, 5, 7]},
+  {"from": 3, "set": {"3": "$1,000 per month"}, "keep": [2]}
+ ]
+}

@@ -1,0 +1,2292 @@
+{
+"6": {
+"kind": "cover",
+"use": "Dark blue gradient, centred. Default cover for talks and reports",
+"title": [
+250
+],
+"text": [
+252
+],
+"hint": "text: speaker\\nrole"
+},
+"7": {
+"kind": "cover",
+"use": "Blue-orange gradient, centred",
+"title": [
+258
+],
+"text": [
+260
+],
+"hint": "text: speaker\\nrole"
+},
+"8": {
+"kind": "cover",
+"use": "Light blue gradient, centred",
+"title": [
+266
+],
+"text": [
+268
+],
+"hint": "text: speaker\\nrole"
+},
+"9": {
+"kind": "cover",
+"use": "Blue-orange gradient, title with a subtitle line",
+"title": [
+276
+],
+"text": [
+275
+],
+"hint": "title: TITLE\\nsubtitle; text: speaker\\nrole"
+},
+"10": {
+"kind": "cover",
+"use": "Light gradient, speaker photo, partner logo",
+"title": [
+282
+],
+"text": [
+283
+],
+"images": [
+287,
+[
+284,
+286
+]
+],
+"hint": "images: speaker photo, partner logo"
+},
+"11": {
+"kind": "cover",
+"use": "Blue-orange gradient, speaker photo, partner logo",
+"title": [
+293
+],
+"text": [
+297
+],
+"images": [
+298,
+[
+294,
+296
+]
+],
+"hint": "images: speaker photo, partner logo"
+},
+"12": {
+"kind": "cover",
+"use": "White left half, gradient right, partner logo",
+"title": [
+304
+],
+"subtitle": [
+305
+],
+"images": [
+[
+307,
+308
+]
+],
+"hint": "images: partner logo"
+},
+"13": {
+"kind": "cover",
+"use": "Speaker cut-out (transparent PNG) on gradient",
+"title": [
+316
+],
+"text": [
+317
+],
+"images": [
+315,
+[
+318,
+320
+]
+],
+"hint": "text: name\\nrole; images: cut-out, partner logo"
+},
+"15": {
+"kind": "cover-proposal",
+"use": "Proposal cover: blue, client site in a laptop",
+"title": [
+334
+],
+"text": [
+336,
+337
+],
+"images": [
+[
+335,
+333
+],
+[
+339,
+340
+]
+],
+"hint": "title: SEO FOR client.com; text: Valid till\\ndate, Prepared by\\nname; images: site screenshot, client logo. Badge captions and the NOTE text are ready-made; badge captions are in Ukrainian"
+},
+"16": {
+"kind": "cover-proposal",
+"use": "Proposal cover: blue band, row of 8 badges",
+"title": [
+369
+],
+"text": [
+371,
+416
+],
+"images": [
+[
+370,
+368
+],
+[
+372,
+373
+]
+],
+"hint": "same as 15"
+},
+"17": {
+"kind": "cover-proposal",
+"use": "Proposal cover: white left, gradient right with laptop",
+"title": [
+422
+],
+"text": [
+427
+],
+"images": [
+[
+425,
+424
+],
+[
+432,
+430
+]
+],
+"hint": "text: date\\nname; images: site screenshot, client logo. Badge captions and the NOTE text are ready-made; badge captions are in Ukrainian"
+},
+"18": {
+"kind": "cover-proposal",
+"use": "Proposal cover: white left, blue right with laptop",
+"title": [
+449
+],
+"text": [
+465
+],
+"images": [
+[
+453,
+452
+],
+[
+468,
+450
+]
+],
+"hint": "same as 17"
+},
+"19": {
+"kind": "divider",
+"use": "Blue section divider. Default",
+"title": [
+474
+]
+},
+"20": {
+"kind": "divider",
+"use": "Black divider, only for strong emphasis",
+"title": [
+482
+],
+"drop": [
+480
+]
+},
+"110": {
+"kind": "divider",
+"use": "White left with title, branded photo right. Also a closing slide with a QR code",
+"title": [
+2155
+],
+"images": [
+2156
+],
+"art": [
+2157
+],
+"quiet": true,
+"hint": "images: QR code (optional); swap the photo with \"img\": {\"2157\": \"netpeak:119\"} (119-126)"
+},
+"22": {
+"kind": "agenda",
+"use": "Agenda, white. Numbers are added for you (up to 8)",
+"agenda": [
+493,
+494
+],
+"geo": {
+"493": [
+0.2,
+1.25,
+1.4,
+4.17,
+"b"
+],
+"494": [
+1.84,
+1.25,
+6.8,
+4.17,
+"b"
+]
+},
+"hint": "items: [\"SECTION\", ...]"
+},
+"23": {
+"kind": "agenda",
+"use": "Agenda, black",
+"agenda": [
+501,
+502
+],
+"geo": {
+"501": [
+0.2,
+1.25,
+1.4,
+4.17,
+"b"
+],
+"502": [
+1.84,
+1.25,
+6.8,
+4.17,
+"b"
+]
+},
+"hint": "items: [\"SECTION\", ...]"
+},
+"33": {
+"kind": "cards",
+"use": "2 cards, small title left",
+"family": "cards",
+"title": [
+641
+],
+"subtitle": [
+642
+],
+"label": [
+643
+],
+"text": [
+634
+],
+"items": [
+{
+"title": 636,
+"body": 637,
+"with": [
+635
+]
+},
+{
+"title": 639,
+"body": 640,
+"with": [
+638
+]
+}
+],
+"n": 2
+},
+"34": {
+"kind": "cards",
+"use": "3 wide cards: room for 2-4 lines each",
+"family": "cards",
+"title": [
+658
+],
+"label": [
+659
+],
+"text": [
+651
+],
+"items": [
+{
+"title": 649,
+"body": 650,
+"with": [
+648
+]
+},
+{
+"title": 656,
+"body": 657,
+"with": [
+655
+]
+},
+{
+"title": 653,
+"body": 654,
+"with": [
+652
+]
+}
+],
+"n": 3
+},
+"32": {
+"kind": "cards",
+"use": "4 cards 2x2",
+"family": "cards",
+"title": [
+627
+],
+"subtitle": [
+628
+],
+"label": [
+629
+],
+"text": [
+614
+],
+"items": [
+{
+"title": 622,
+"body": 623,
+"with": [
+621
+]
+},
+{
+"title": 625,
+"body": 626,
+"with": [
+624
+]
+},
+{
+"title": 616,
+"body": 617,
+"with": [
+615
+]
+},
+{
+"title": 619,
+"body": 620,
+"with": [
+618
+]
+}
+],
+"n": 4
+},
+"31": {
+"kind": "cards",
+"use": "6 cards 2x3",
+"family": "cards",
+"title": [
+607
+],
+"subtitle": [
+608
+],
+"label": [
+609
+],
+"text": [
+594
+],
+"items": [
+{
+"title": 589,
+"body": 590,
+"with": [
+588
+]
+},
+{
+"title": 592,
+"body": 593,
+"with": [
+591
+]
+},
+{
+"title": 602,
+"body": 603,
+"with": [
+601
+]
+},
+{
+"title": 605,
+"body": 606,
+"with": [
+604
+]
+},
+{
+"title": 596,
+"body": 597,
+"with": [
+595
+]
+},
+{
+"title": 599,
+"body": 600,
+"with": [
+598
+]
+}
+],
+"n": 6
+},
+"35": {
+"kind": "columns",
+"use": "3 columns with arrows, much white space",
+"family": "columns",
+"title": [
+664
+],
+"subtitle": [
+665
+],
+"items": [
+{
+"both": 667,
+"with": [
+666
+]
+},
+{
+"both": 669,
+"with": [
+668
+]
+},
+{
+"both": 671,
+"with": [
+670
+]
+}
+],
+"n": 3
+},
+"36": {
+"kind": "columns",
+"use": "6 text blocks 3x2",
+"family": "columns",
+"title": [
+676
+],
+"subtitle": [
+677
+],
+"items": [
+{
+"both": 680
+},
+{
+"both": 678
+},
+{
+"both": 679
+},
+{
+"both": 683
+},
+{
+"both": 681
+},
+{
+"both": 682
+}
+],
+"n": 6
+},
+"37": {
+"kind": "columns",
+"use": "12 text blocks 4x3, dense",
+"family": "columns",
+"title": [
+688
+],
+"subtitle": [
+689
+],
+"items": [
+{
+"both": 690
+},
+{
+"both": 691
+},
+{
+"both": 692
+},
+{
+"both": 693
+},
+{
+"both": 694
+},
+{
+"both": 695
+},
+{
+"both": 696
+},
+{
+"both": 697
+},
+{
+"both": 698
+},
+{
+"both": 699
+},
+{
+"both": 700
+},
+{
+"both": 701
+}
+],
+"n": 12
+},
+"46": {
+"kind": "rows",
+"use": "2 rows: heading -> text",
+"family": "rows",
+"title": [
+857
+],
+"subtitle": [
+859
+],
+"label": [
+858
+],
+"items": [
+{
+"title": 851,
+"body": 852,
+"with": [
+855
+]
+},
+{
+"title": 853,
+"body": 854,
+"with": [
+856
+]
+}
+],
+"n": 2
+},
+"45": {
+"kind": "rows",
+"use": "3 rows: heading -> text",
+"family": "rows",
+"title": [
+844
+],
+"subtitle": [
+846
+],
+"label": [
+845
+],
+"items": [
+{
+"title": 835,
+"body": 836,
+"with": [
+841
+]
+},
+{
+"title": 837,
+"body": 838,
+"with": [
+842
+]
+},
+{
+"title": 839,
+"body": 840,
+"with": [
+843
+]
+}
+],
+"n": 3
+},
+"47": {
+"kind": "rows",
+"use": "4 rows: heading -> text. Good for steps",
+"family": "rows",
+"title": [
+870
+],
+"subtitle": [
+872
+],
+"label": [
+871
+],
+"items": [
+{
+"title": 873,
+"body": 874,
+"with": [
+877
+]
+},
+{
+"title": 875,
+"body": 876,
+"with": [
+878
+]
+},
+{
+"title": 864,
+"body": 865,
+"with": [
+868
+]
+},
+{
+"title": 866,
+"body": 867,
+"with": [
+869
+]
+}
+],
+"n": 4
+},
+"38": {
+"kind": "bullets",
+"use": "Up to 8 short points with arrows, 3 columns",
+"family": "bullets",
+"title": [
+707
+],
+"text": [
+724
+],
+"items": [
+{
+"body": 708,
+"with": [
+709
+]
+},
+{
+"body": 710,
+"with": [
+711
+]
+},
+{
+"body": 712,
+"with": [
+713
+]
+},
+{
+"body": 714,
+"with": [
+715
+]
+},
+{
+"body": 716,
+"with": [
+717
+]
+},
+{
+"body": 718,
+"with": [
+719
+]
+},
+{
+"body": 720,
+"with": [
+721
+]
+},
+{
+"body": 722,
+"with": [
+723
+]
+}
+],
+"hint": "items: [\"point\", ...]; text: small bold heading",
+"n": 8
+},
+"39": {
+"kind": "bullets",
+"use": "Up to 12 short points with arrows, 2 columns",
+"family": "bullets",
+"title": [
+730
+],
+"text": [
+731
+],
+"items": [
+{
+"body": 732,
+"with": [
+733
+]
+},
+{
+"body": 734,
+"with": [
+735
+]
+},
+{
+"body": 736,
+"with": [
+737
+]
+},
+{
+"body": 738,
+"with": [
+739
+]
+},
+{
+"body": 740,
+"with": [
+741
+]
+},
+{
+"body": 742,
+"with": [
+743
+]
+},
+{
+"body": 744,
+"with": [
+745
+]
+},
+{
+"body": 746,
+"with": [
+747
+]
+},
+{
+"body": 748,
+"with": [
+749
+]
+},
+{
+"body": 750,
+"with": [
+751
+]
+},
+{
+"body": 752,
+"with": [
+753
+]
+},
+{
+"body": 754,
+"with": [
+755
+]
+}
+],
+"hint": "items: [\"point\", ...]; text: small bold heading",
+"n": 12
+},
+"40": {
+"kind": "bullets",
+"use": "Hub: 8 points around one idea",
+"title": [
+761
+],
+"text": [
+764
+],
+"items": [
+{
+"body": 765,
+"with": [
+766
+]
+},
+{
+"body": 772,
+"with": [
+771
+]
+},
+{
+"body": 769,
+"with": [
+762
+]
+},
+{
+"body": 775,
+"with": [
+776
+]
+},
+{
+"body": 768,
+"with": [
+767
+]
+},
+{
+"body": 777,
+"with": [
+778
+]
+},
+{
+"body": 770,
+"with": [
+763
+]
+},
+{
+"body": 774,
+"with": [
+773
+]
+}
+],
+"hint": "text: the centre; use exactly 8 items",
+"n": 8
+},
+"41": {
+"kind": "photo",
+"use": "Tall photo right, text left",
+"title": [
+785
+],
+"subtitle": [
+787
+],
+"label": [
+786
+],
+"text": [
+783
+],
+"images": [
+784
+]
+},
+"42": {
+"kind": "photo",
+"use": "Photo centre, text left, caption right",
+"title": [
+795
+],
+"label": [
+796
+],
+"text": [
+794,
+798
+],
+"images": [
+797
+],
+"hint": "text: body, small caption"
+},
+"43": {
+"kind": "photo",
+"use": "Wide photo below, text on top",
+"title": [
+806
+],
+"subtitle": [
+808
+],
+"label": [
+807
+],
+"text": [
+805
+],
+"images": [
+804
+]
+},
+"44": {
+"kind": "photo",
+"use": "4 photo cards",
+"title": [
+828
+],
+"subtitle": [
+827
+],
+"label": [
+829
+],
+"items": [
+{
+"image": 816,
+"title": 815,
+"body": 817
+},
+{
+"image": 824,
+"title": 818,
+"body": 819
+},
+{
+"image": 825,
+"title": 820,
+"body": 821
+},
+{
+"image": 826,
+"title": 822,
+"body": 823
+}
+],
+"hint": "item title: NAME\\nsubtitle",
+"n": 4
+},
+"49": {
+"kind": "chart",
+"use": "One chart left, text right",
+"title": [
+891
+],
+"subtitle": [
+894
+],
+"label": [
+893
+],
+"text": [
+892
+],
+"button": [
+896
+],
+"chart": [
+889
+],
+"images": [
+889
+],
+"sample": [
+890
+]
+},
+"51": {
+"kind": "chart",
+"use": "Two charts side by side",
+"title": [
+927
+],
+"subtitle": [
+926
+],
+"label": [
+929
+],
+"text": [
+928,
+930
+],
+"chart": [
+922,
+924
+],
+"images": [
+922,
+924
+],
+"sample": [
+923,
+925,
+932,
+933
+],
+"hint": "text: caption left, caption right"
+},
+"52": {
+"kind": "chart",
+"use": "Progress ring with a number, statement right",
+"label": [
+941
+],
+"text": [
+940,
+942,
+943
+],
+"button": [
+944
+],
+"chart": [
+938
+],
+"sample": [
+939
+],
+"hint": "text: 70%, statement, body; chart: {\"type\":\"donut\",\"value\":70}"
+},
+"53": {
+"kind": "chart",
+"use": "One chart right, text left",
+"title": [
+958
+],
+"subtitle": [
+961
+],
+"label": [
+960
+],
+"text": [
+959
+],
+"button": [
+962
+],
+"chart": [
+949
+],
+"images": [
+949
+],
+"sample": [
+950,
+951,
+952,
+953,
+954,
+955,
+956,
+957
+]
+},
+"54": {
+"kind": "chart",
+"use": "Black, full-width chart with one conclusion",
+"title": [
+970
+],
+"label": [
+967
+],
+"text": [
+969
+],
+"chart": [
+968
+],
+"dark": true,
+"geo": {
+"968": [
+0.2,
+1.5,
+9.6,
+3.95
+],
+"969": [
+8.0,
+0.45,
+1.75,
+0.85
+]
+},
+"hint": "title: the conclusion in a sentence; text: key number"
+},
+"50": {
+"kind": "funnel",
+"use": "4-stage funnel, text right",
+"title": [
+901
+],
+"subtitle": [
+904
+],
+"label": [
+903
+],
+"text": [
+902
+],
+"items": [
+{
+"title": 911,
+"body": 910,
+"with": [
+906
+]
+},
+{
+"title": 913,
+"body": 912,
+"with": [
+907
+]
+},
+{
+"title": 915,
+"body": 914,
+"with": [
+908
+]
+},
+{
+"title": 917,
+"body": 916,
+"with": [
+909
+]
+}
+],
+"hint": "use exactly 4 items",
+"n": 4
+},
+"55": {
+"kind": "timeline",
+"use": "4 columns on a time line, several entries each",
+"title": [
+976
+],
+"label": [
+977
+],
+"items": [
+{
+"title": 983,
+"body": 987,
+"with": [
+982
+]
+},
+{
+"title": 984,
+"body": 988,
+"with": [
+979
+]
+},
+{
+"title": 985,
+"body": 989,
+"with": [
+980
+]
+},
+{
+"title": 986,
+"body": 990,
+"with": [
+981
+]
+}
+],
+"sample": [
+991
+],
+"like": {
+"989": 988,
+"990": 988
+},
+"hint": "item body: label\\ntext\\nlabel\\ntext",
+"n": 4
+},
+"56": {
+"kind": "timeline",
+"use": "Bar with 4 phases and notes",
+"title": [
+997
+],
+"label": [
+998
+],
+"items": [
+{
+"title": 999,
+"body": 1003
+},
+{
+"title": 1000,
+"body": 1004
+},
+{
+"title": 1001,
+"body": 1005
+},
+{
+"title": 1002,
+"body": 1006
+}
+],
+"hint": "item title: phase (short); body: note",
+"n": 4
+},
+"61": {
+"kind": "growth",
+"use": "3 growing circles with a result badge. Only when the numbers grow",
+"title": [
+1244
+],
+"subtitle": [
+1245
+],
+"text": [
+1249
+],
+"items": [
+{
+"title": 1246
+},
+{
+"title": 1247
+},
+{
+"title": 1248
+}
+],
+"hint": "item title: 100 000\\nusers\\nDecember; text: +120%\\nin 3 months",
+"n": 3
+},
+"67": {
+"kind": "table",
+"use": "One table, any size up to about 9 rows",
+"title": [
+1321
+],
+"subtitle": [
+1322
+],
+"button": [
+1324
+],
+"table": [
+1323
+],
+"hint": "\"total\": true styles the last row as a total"
+},
+"68": {
+"kind": "table",
+"use": "Two small tables side by side",
+"title": [
+1331
+],
+"subtitle": [
+1332
+],
+"text": [
+1335,
+1336
+],
+"button": [
+1337
+],
+"table": [
+1334,
+1333
+],
+"geo": {
+"1334": [
+0.22,
+2.48,
+4.67,
+2.9
+],
+"1333": [
+5.11,
+2.48,
+4.67,
+2.9
+],
+"1335": [
+0.2,
+2.14,
+4.67,
+0.18
+],
+"1336": [
+5.09,
+2.14,
+4.67,
+0.18
+]
+},
+"hint": "text: caption left, caption right"
+},
+"70": {
+"kind": "about",
+"use": "Netpeak in numbers with badges and awards. Ready-made facts: check them before sending",
+"prefilled": true,
+"title": [
+1350
+]
+},
+"71": {
+"kind": "about",
+"use": "Certificates and awards wall. Ready-made facts: check them before sending",
+"prefilled": true
+},
+"72": {
+"kind": "about",
+"use": "Netpeak in 7 big numbers. Ready-made facts: check them before sending. With your own items: any 4 or 7 big numbers",
+"prefilled": true,
+"family": "stats",
+"title": [
+1546
+],
+"label": [
+1547
+],
+"text": [
+1545
+],
+"items": [
+{
+"title": 1549,
+"body": 1552
+},
+{
+"title": 1548,
+"body": 1551
+},
+{
+"title": 1554,
+"body": 1555
+},
+{
+"title": 1556,
+"body": 1557
+},
+{
+"title": 1550,
+"body": 1553
+},
+{
+"title": 1560,
+"body": 1561
+},
+{
+"title": 1558,
+"body": 1559
+}
+],
+"sample": [
+1562,
+1563,
+1564
+],
+"n": 7
+},
+"73": {
+"kind": "about",
+"use": "Office map. Ready-made facts: check them before sending",
+"prefilled": true,
+"title": [
+1610
+],
+"text": [
+1609
+]
+},
+"74": {
+"kind": "about",
+"use": "Media logos, black",
+"prefilled": true,
+"title": [
+1615
+]
+},
+"75": {
+"kind": "about",
+"use": "Client logos",
+"prefilled": true,
+"title": [
+1633
+]
+},
+"76": {
+"kind": "about",
+"use": "Social responsibility, detailed. Ready-made facts: check them before sending",
+"prefilled": true,
+"title": [
+1665
+]
+},
+"77": {
+"kind": "about",
+"use": "Social responsibility, short. Ready-made facts: check them before sending",
+"prefilled": true,
+"title": [
+1684
+]
+},
+"78": {
+"kind": "about",
+"use": "Reporting dashboard",
+"prefilled": true,
+"title": [
+1698
+],
+"text": [
+1701
+]
+},
+"79": {
+"kind": "about",
+"use": "Client account",
+"prefilled": true,
+"title": [
+1707
+],
+"text": [
+1710
+],
+"button": [
+1711
+]
+},
+"80": {
+"kind": "about",
+"use": "Fractal companies. Ready-made facts: check them before sending",
+"prefilled": true,
+"title": [
+1717
+],
+"text": [
+1734
+]
+},
+"84": {
+"kind": "team",
+"use": "Up to 4 people, large photos",
+"family": "team",
+"title": [
+1799
+],
+"subtitle": [
+1809
+],
+"label": [
+1810
+],
+"items": [
+{
+"image": 1801,
+"both": 1802
+},
+{
+"image": 1803,
+"both": 1804
+},
+{
+"image": 1805,
+"both": 1806
+},
+{
+"image": 1807,
+"both": 1808
+}
+],
+"hint": "item: image, title = name, body = role",
+"n": 4
+},
+"85": {
+"kind": "team",
+"use": "Up to 4 people with 3 facts each",
+"title": [
+1815
+],
+"items": [
+{
+"image": 1817,
+"both": 1818
+},
+{
+"image": 1819,
+"both": 1820
+},
+{
+"image": 1821,
+"both": 1823
+},
+{
+"image": 1822,
+"both": 1824
+}
+],
+"hint": "body: role\\nfact\\nfact\\nfact",
+"n": 4
+},
+"86": {
+"kind": "team",
+"use": "Up to 4 people with a full bio",
+"title": [
+1829
+],
+"drop": [
+1830
+],
+"items": [
+{
+"image": 1832,
+"title": 1833,
+"body": 1831
+},
+{
+"image": 1836,
+"title": 1835,
+"body": 1834
+},
+{
+"image": 1838,
+"title": 1839,
+"body": 1837
+},
+{
+"image": 1842,
+"title": 1841,
+"body": 1840
+}
+],
+"hint": "title: NAME\\nrole; body: **Projects**: ...",
+"n": 4
+},
+"83": {
+"kind": "team",
+"use": "Up to 8 people, text left",
+"family": "team",
+"title": [
+1776
+],
+"text": [
+1794
+],
+"items": [
+{
+"image": 1778,
+"both": 1779
+},
+{
+"image": 1780,
+"both": 1781
+},
+{
+"image": 1782,
+"both": 1783
+},
+{
+"image": 1784,
+"both": 1785
+},
+{
+"image": 1786,
+"both": 1787
+},
+{
+"image": 1788,
+"both": 1789
+},
+{
+"image": 1790,
+"both": 1791
+},
+{
+"image": 1792,
+"both": 1793
+}
+],
+"n": 8
+},
+"82": {
+"kind": "team",
+"use": "Up to 12 people",
+"family": "team",
+"title": [
+1746
+],
+"items": [
+{
+"image": 1748,
+"both": 1749
+},
+{
+"image": 1750,
+"both": 1751
+},
+{
+"image": 1752,
+"both": 1753
+},
+{
+"image": 1754,
+"both": 1755
+},
+{
+"image": 1756,
+"both": 1757
+},
+{
+"image": 1758,
+"both": 1759
+},
+{
+"image": 1760,
+"both": 1761
+},
+{
+"image": 1762,
+"both": 1763
+},
+{
+"image": 1764,
+"both": 1765
+},
+{
+"image": 1766,
+"both": 1767
+},
+{
+"image": 1768,
+"both": 1769
+},
+{
+"image": 1770,
+"both": 1771
+}
+],
+"n": 12
+},
+"88": {
+"kind": "quote",
+"use": "Short quote with the big star",
+"label": [
+1854
+],
+"text": [
+1855
+]
+},
+"89": {
+"kind": "quote",
+"use": "Quote with author and photo",
+"label": [
+1862
+],
+"text": [
+1863,
+1865
+],
+"images": [
+1864
+],
+"hint": "text: quote, AUTHOR\\nrole"
+},
+"90": {
+"kind": "quote",
+"use": "Long quote, small title left",
+"title": [
+1872
+],
+"label": [
+1871
+],
+"text": [
+1874,
+1873
+],
+"hint": "text: quote, comment"
+},
+"92": {
+"kind": "results",
+"use": "1 big number + chart or screenshot",
+"family": "stats",
+"title": [
+1887
+],
+"subtitle": [
+1888
+],
+"items": [
+{
+"title": 1890,
+"body": 1891,
+"with": [
+1889
+]
+}
+],
+"chart": [
+1885
+],
+"images": [
+1885
+],
+"n": 1
+},
+"93": {
+"kind": "results",
+"use": "2 big numbers + chart or screenshot",
+"family": "stats",
+"title": [
+1898
+],
+"subtitle": [
+1899
+],
+"items": [
+{
+"title": 1904,
+"body": 1905,
+"with": [
+1903
+]
+},
+{
+"title": 1901,
+"body": 1902,
+"with": [
+1900
+]
+}
+],
+"chart": [
+1896
+],
+"images": [
+1896
+],
+"n": 2
+},
+"94": {
+"kind": "case",
+"use": "Case: meta row, 2 images, task and result",
+"title": [
+1910
+],
+"subtitle": [
+1911
+],
+"label": [
+1912
+],
+"text": [
+1913,
+1916,
+1917,
+1918,
+1919,
+1920
+],
+"images": [
+1915,
+1914
+],
+"hint": "text: about, Year\\n2026, Category\\nname, Extra\\nvalue, Task\\ntext\\npoints, Result\\ntext\\npoints"
+},
+"95": {
+"kind": "case",
+"use": "Case: 2 big numbers + chart or screenshot",
+"title": [
+1927
+],
+"label": [
+1926
+],
+"text": [
+1929
+],
+"items": [
+{
+"title": 1934,
+"body": 1935,
+"with": [
+1933
+]
+},
+{
+"title": 1931,
+"body": 1932,
+"with": [
+1930
+]
+}
+],
+"chart": [
+1928
+],
+"images": [
+1928
+],
+"hint": "text: client name",
+"n": 2
+},
+"96": {
+"kind": "case",
+"use": "Case: 2 stacked screenshots, client logo",
+"title": [
+1942
+],
+"label": [
+1941
+],
+"text": [
+1948
+],
+"images": [
+1947,
+1943,
+[
+1946,
+1944,
+1945
+]
+],
+"hint": "images: top, bottom, client logo"
+},
+"97": {
+"kind": "case",
+"use": "Case as a mosaic: numbers, quote, statement",
+"title": [
+1955
+],
+"label": [
+1956
+],
+"text": [
+[
+1971,
+1957
+],
+[
+1959,
+1958
+],
+1960,
+1968,
+[
+1973,
+1969
+],
+1970
+],
+"items": [
+{
+"title": 1965,
+"body": 1966,
+"with": [
+1964
+]
+},
+{
+"title": 1962,
+"body": 1963,
+"with": [
+1961
+]
+}
+],
+"hint": "text: statement, small title, its text, caption on the blue arrow card, quote, source",
+"n": 2
+},
+"98": {
+"kind": "case",
+"use": "Same mosaic on black",
+"title": [
+1985
+],
+"label": [
+1986
+],
+"text": [
+[
+1995,
+1978
+],
+[
+1987,
+1979
+],
+1988,
+1993,
+[
+1997,
+1982
+],
+1994
+],
+"items": [
+{
+"title": 1991,
+"body": 1992,
+"with": [
+1981
+]
+},
+{
+"title": 1989,
+"body": 1990,
+"with": [
+1980
+]
+}
+],
+"hint": "text: statement, small title, its text, caption on the blue arrow card, quote, source",
+"n": 2
+},
+"100": {
+"kind": "product",
+"use": "4 phone screens",
+"label": [
+2009
+],
+"images": [
+[
+2021,
+2020
+],
+[
+2018,
+2017
+],
+[
+2015,
+2014
+],
+[
+2012,
+2011
+]
+],
+"hint": "images: portrait screenshots"
+},
+"101": {
+"kind": "product",
+"use": "1 phone screen, text left",
+"title": [
+2029
+],
+"subtitle": [
+2030
+],
+"label": [
+2028
+],
+"text": [
+2034
+],
+"images": [
+[
+2032,
+2033
+]
+],
+"hint": "text: category\\nTITLE\\ntext"
+},
+"102": {
+"kind": "product",
+"use": "1 phone screen on black",
+"title": [
+2041
+],
+"subtitle": [
+2042
+],
+"label": [
+2040
+],
+"text": [
+2046
+],
+"images": [
+[
+2044,
+2045
+]
+],
+"hint": "text: category\\nTITLE\\ntext"
+},
+"103": {
+"kind": "product",
+"use": "3 tall images with captions",
+"title": [
+2052
+],
+"subtitle": [
+2053
+],
+"label": [
+2051
+],
+"text": [
+2054
+],
+"items": [
+{
+"image": 2057,
+"body": 2058
+},
+{
+"image": 2056,
+"body": 2059
+},
+{
+"image": 2055,
+"body": 2060
+}
+],
+"hint": "text: category\\nTITLE\\ntext",
+"n": 3
+},
+"104": {
+"kind": "product",
+"use": "Website in a laptop, text left",
+"title": [
+2068
+],
+"subtitle": [
+2069
+],
+"label": [
+2067
+],
+"text": [
+2074
+],
+"images": [
+[
+2071,
+2070
+]
+],
+"hint": "text: category\\nTITLE\\ntext"
+},
+"105": {
+"kind": "product",
+"use": "2 websites in laptops",
+"title": [
+2081
+],
+"subtitle": [
+2082
+],
+"label": [
+2080
+],
+"text": [
+2092
+],
+"images": [
+[
+2085,
+2084
+],
+[
+2089,
+2088
+]
+]
+},
+"108": {
+"kind": "contacts",
+"use": "1 contact",
+"family": "contacts",
+"title": [
+2119
+],
+"items": [
+{
+"image": 2124,
+"title": 2125,
+"labels": 2123,
+"contacts": 2121,
+"with": [
+2122
+]
+}
+],
+"hint": "item: image, title = Name\\nrole, contacts = mail\\ntelegram\\nphone, labels (default Ukrainian: Пошта\\nТелеграм\\nТелефон)",
+"n": 1
+},
+"107": {
+"kind": "contacts",
+"use": "2 contacts",
+"family": "contacts",
+"title": [
+2103
+],
+"items": [
+{
+"image": 2108,
+"title": 2109,
+"labels": 2107,
+"contacts": 2105,
+"with": [
+2106
+]
+},
+{
+"image": 2113,
+"title": 2114,
+"labels": 2112,
+"contacts": 2110,
+"with": [
+2111
+]
+}
+],
+"hint": "item: image, title = Name\\nrole, contacts = mail\\ntelegram\\nphone, labels (default Ukrainian: Пошта\\nТелеграм\\nТелефон)",
+"n": 2
+},
+"109": {
+"kind": "contacts",
+"use": "4 contacts",
+"family": "contacts",
+"title": [
+2130
+],
+"items": [
+{
+"image": 2134,
+"title": 2135,
+"labels": 2133,
+"contacts": 2131,
+"with": [
+2132
+]
+},
+{
+"image": 2144,
+"title": 2145,
+"labels": 2143,
+"contacts": 2141,
+"with": [
+2142
+]
+},
+{
+"image": 2139,
+"title": 2140,
+"labels": 2138,
+"contacts": 2136,
+"with": [
+2137
+]
+},
+{
+"image": 2149,
+"title": 2150,
+"labels": 2148,
+"contacts": 2146,
+"with": [
+2147
+]
+}
+],
+"hint": "item: image, title = Name\\nrole, contacts = mail\\ntelegram\\nphone, labels (default Ukrainian: Пошта\\nТелеграм\\nТелефон)",
+"n": 4
+},
+"111": {
+"kind": "closing",
+"use": "Dark blue gradient. Default closing slide",
+"title": [
+2163
+]
+},
+"112": {
+"kind": "closing",
+"use": "Blue-orange gradient",
+"title": [
+2169
+]
+},
+"113": {
+"kind": "closing",
+"use": "Speaker card: photo and contacts",
+"title": [
+2175
+],
+"text": [
+2176,
+2179
+],
+"images": [
+2178
+],
+"hint": "text: NAME\\nrole, mail\\ntelegram\\nphone"
+},
+"114": {
+"kind": "closing",
+"use": "QR codes of Netpeak social media, Ukrainian. Ready-made facts: check them before sending",
+"prefilled": true,
+"title": [
+2187
+]
+},
+"115": {
+"kind": "closing",
+"use": "Big QR code to more cases",
+"prefilled": true,
+"title": [
+2197
+],
+"images": [
+2200
+]
+},
+"117": {
+"kind": "closing",
+"use": "Full-screen branded photo with logo: first or last slide",
+"prefilled": true
+}
+}

@@ -1,0 +1,4 @@
+Invented client for the example.
+example.com is an online store for home goods. Service: SEO. Contract signed. The client opened access to analytics.
+Goal: grow organic revenue in Poland in 12 months. Budget: $1,000 per month.
+Next: create the chat, send the brief, start the technical audit.
